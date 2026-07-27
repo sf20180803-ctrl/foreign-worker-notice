@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>雇主聘僱外籍勞工法令宣導須知</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans min-h-screen flex flex-col items-center justify-between">
+
+  <!-- 主內容容器 -->
+  <main class="w-full max-w-md md:max-w-xl mx-auto my-auto p-4">
+    <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200">
+      
+      <!-- 1. 封面照片區域 (把 my-photo.jpg 改成你的照片檔名) -->
+      <div class="relative h-64 md:h-72 bg-slate-200">
+        <img src="C:\Users\JW2026\Desktop\榆晴\交工文件宣導\my-photo.jpg.jpg" 
+             alt="雇主法律宣導形象照" 
+             class="w-full h-full object-cover object-center">
+        
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-slate-900/30 to-transparent flex items-end p-6">
+          <div class="text-white">
+            <span class="bg-indigo-600 text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wide">法令宣導</span>
+            <h1 class="text-2xl md:text-3xl font-extrabold mt-1">雇主法令宣導須知</h1>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 主頁說明文字 -->
+      <div class="p-6">
+        <p class="text-slate-600 text-sm md:text-base leading-relaxed text-center mb-6">
+          歡迎光臨！本站提供最新雇主聘僱外國人相關法規與注意事項。請點選下方按鈕直接查看或下載宣導文件。
+        </p>
+
+        <!-- 3. 兩個專區按鈕 (直接連結到 PDF) -->
+        <div class="space-y-4">
+          
+          <!-- 看護工專區按鈕 -->
+          <a href="caregiver.pdf" target="_blank" 
+             class="w-full py-4 px-6 bg-indigo-600 hover:bg-indigo-700 active:scale-[0.98] text-white font-bold rounded-2xl shadow-lg shadow-indigo-200 transition flex items-center justify-between group">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🏠</span>
+              <span class="text-lg">看護工專區</span>
+            </div>
+            <span class="text-indigo-200 group-hover:translate-x-1 transition">開啟文件 →</span>
+          </a>
+
+          <!-- 廠工、農業工專區按鈕 -->
+          <a href="factory.pdf" target="_blank" 
+             class="w-full py-4 px-6 bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] text-white font-bold rounded-2xl shadow-lg shadow-emerald-200 transition flex items-center justify-between group">
+            <div class="flex items-center gap-3">
+              <span class="text-2xl">🏭</span>
+              <span class="text-lg">廠工、農業工專區</span>
+            </div>
+            <span class="text-emerald-200 group-hover:translate-x-1 transition">開啟文件 →</span>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- 頁尾宣告 -->
+      <div class="bg-slate-50 px-6 py-4 border-t border-slate-100 text-center text-xs text-slate-400">
+        雇主權益與法令宣導網 ｜ 點擊按鈕將開啟 PDF 文件
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
